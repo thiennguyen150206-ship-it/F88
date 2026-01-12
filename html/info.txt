@@ -1,0 +1,16 @@
+link1:
+https://github.com/thiennguyen150206-ship-it/F88.git
+
+link2:
+echo "# F88" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/thiennguyen150206-ship-it/F88.git
+git push -u origin main
+
+link3:
+git remote add origin https://github.com/thiennguyen150206-ship-it/F88.git
+git branch -M main
+git push -u origin main
